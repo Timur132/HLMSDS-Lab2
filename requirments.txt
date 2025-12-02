@@ -1,0 +1,8 @@
+gpiozero
+matplotlib
+numpy
+opencv-python
+picamera2
+pycocotools
+tensorflow
+tf-keras
